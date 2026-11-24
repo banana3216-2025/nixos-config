@@ -149,6 +149,7 @@
             })
 
             inputs.quickshell.overlays.default
+            inputs.prismlauncher.overlays.default
           ];
 
           home-manager.useGlobalPkgs = true;

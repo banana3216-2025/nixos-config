@@ -136,6 +136,7 @@ in {
     quickshell
     gimp
     davinci-resolve
+    prismlauncher
 
     bibata-cursors
 
