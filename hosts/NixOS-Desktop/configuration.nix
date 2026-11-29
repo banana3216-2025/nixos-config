@@ -235,10 +235,6 @@ in {
     cliphist
     feh
 
-    vscode
-    gimp
-    davinci-resolve
-    kicad
     tetrio-desktop
 
     inputs.nvf-config.packages.${pkgs.stdenv.hostPlatform.system}.default
@@ -351,7 +347,6 @@ in {
   };
 
   custom-modules.tools.my-nas.enable = true;
-  custom-modules.desktop.printing.enable = true;
 
   programs.driftwm.enable = true; # Testing Out DriftWM
 
