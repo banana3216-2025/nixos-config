@@ -25,9 +25,6 @@
     quickshell.url = "github:quickshell-mirror/quickshell";
     quickshell.inputs.nixpkgs.follows = "nixpkgs";
 
-    driftwm.url = "github:malbiruk/driftwm";
-    driftwm.inputs.nixpkgs.follows = "nixpkgs";
-
     zjstatus.url = "github:dj95/zjstatus";
     zjstatus.inputs.nixpkgs.follows = "nixpkgs";
 
@@ -56,7 +53,6 @@
     catppuccin,
     stylix,
     quickshell,
-    driftwm,
     zjstatus,
     qml-go-lsp,
     nix-flatpak,
@@ -81,7 +77,6 @@
         nix-flatpak.nixosModules.nix-flatpak
         home-manager.nixosModules.home-manager
         stylix.nixosModules.stylix
-        driftwm.nixosModules.default
         ({
           mainUser,
           inputs,
@@ -94,7 +89,6 @@
               zjstatus = inputs.zjstatus.packages.${prev.stdenv.hostPlatform.system}.default;
             })
 
-            inputs.quickshell.overlays.default
             inputs.prismlauncher.overlays.default
           ];
 

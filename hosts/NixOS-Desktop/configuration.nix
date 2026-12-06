@@ -235,7 +235,9 @@ in {
     cliphist
     feh
 
-    tetrio-desktop
+    (tetrio-desktop.override {
+      withTetrioPlus = true;
+    })
 
     inputs.nvf-config.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.subtui.packages.${pkgs.stdenv.hostPlatform.system}.default
@@ -347,8 +349,6 @@ in {
   };
 
   custom-modules.tools.my-nas.enable = true;
-
-  programs.driftwm.enable = true; # Testing Out DriftWM
 
   specialisation = {
     gamer-mode = {
