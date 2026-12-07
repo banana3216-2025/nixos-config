@@ -22,9 +22,6 @@
     stylix.url = "github:danth/stylix";
     stylix.inputs.nixpkgs.follows = "nixpkgs";
 
-    quickshell.url = "github:quickshell-mirror/quickshell";
-    quickshell.inputs.nixpkgs.follows = "nixpkgs";
-
     zjstatus.url = "github:dj95/zjstatus";
     zjstatus.inputs.nixpkgs.follows = "nixpkgs";
 
@@ -52,7 +49,6 @@
     helium,
     catppuccin,
     stylix,
-    quickshell,
     zjstatus,
     qml-go-lsp,
     nix-flatpak,
@@ -142,7 +138,6 @@
               zjstatus = inputs.zjstatus.packages.${prev.stdenv.hostPlatform.system}.default;
             })
 
-            inputs.quickshell.overlays.default
             inputs.prismlauncher.overlays.default
           ];
 

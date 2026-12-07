@@ -584,26 +584,6 @@
         "type": "github"
       }
     },
-    "quickshell": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1783673918,
-        "narHash": "sha256-cFG5vnmjJcZRVCSUaqQLOdwkX6iqF6bY8IvvmBSGSRs=",
-        "owner": "quickshell-mirror",
-        "repo": "quickshell",
-        "rev": "4df562dfb2475a9057f0f33a8db75808efad8670",
-        "type": "github"
-      },
-      "original": {
-        "owner": "quickshell-mirror",
-        "repo": "quickshell",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
         "catppuccin": "catppuccin",
@@ -615,7 +595,6 @@
         "nvf-config": "nvf-config",
         "prismlauncher": "prismlauncher",
         "qml-go-lsp": "qml-go-lsp_2",
-        "quickshell": "quickshell",
         "stylix": "stylix",
         "subtui": "subtui",
         "wallpapers": "wallpapers",
