@@ -2,6 +2,7 @@
   pkgs,
   mainUser,
   config,
+  lib,
   inputs,
   ...
 }: let
@@ -212,6 +213,18 @@ in {
       };
     };
   };
+
+  home-manager.users = lib.genAttrs ["${mainUser}" "root"] (username: {
+    programs.ssh = {
+      enable = true;
+      matchBlocks."gitea.internal" = {
+        hostname = "gitea.internal";
+        user = "gitea";
+        identityFile = "${config.home-manager.users.${username}.home.homeDirectory}/.ssh/id_ed25519_gitea";
+        identitiesOnly = true;
+      };
+    };
+  });
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
