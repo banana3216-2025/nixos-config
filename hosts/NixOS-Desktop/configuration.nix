@@ -321,6 +321,8 @@ in {
   };
 
   custom-modules.editors.yazi.enable = true;
+  custom-modules.editors.yazi.targetUsers = ["${mainUser}" "root"];
+
   custom-modules.editors.thunar.enable = true;
 
   custom-modules.shell.zsh.enable = true;
