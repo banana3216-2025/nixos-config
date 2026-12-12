@@ -488,11 +488,11 @@
         "qml-go-lsp": "qml-go-lsp"
       },
       "locked": {
-        "lastModified": 1795398656,
-        "narHash": "sha256-6XidNUSasZDRAwOkbLeoG4D4Pc29Du5qwfvzgMB+sU8=",
+        "lastModified": 1797033039,
+        "narHash": "sha256-5M6F4eXPLyvcWkC+9r7ntl18vOKSiuMwFlDZYP2c9dY=",
         "owner": "banana3216-2025",
         "repo": "nvf-config",
-        "rev": "e5103e256330fdfcbb7337b2b964a8673905a0c3",
+        "rev": "407931fa92c71ff83fa88b9fb1debc499dc7d2de",
         "type": "github"
       },
       "original": {

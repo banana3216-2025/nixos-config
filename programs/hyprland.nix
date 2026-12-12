@@ -32,7 +32,14 @@ in {
   config = lib.mkMerge [
     (lib.mkIf (cfg.enable) {
       programs.hyprland.enable = true;
-      services.dbus.enable = true;
+      services.dbus = {
+        enable = true;
+        packages = [pkgs.gnome-keyring pkgs.gcr_4];
+      };
+
+      services.gnome.gnome-keyring.enable = true;
+      security.pam.services.login.enableGnomeKeyring = true;
+
       services.upower.enable = true;
 
       environment.sessionVariables = {
